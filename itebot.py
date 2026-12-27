@@ -8,7 +8,7 @@ from telegram.ext import (
 )
 
 # ID de chat y token del bot 
-BOT_TOKEN = "8148820292:AAEUw51nAxTCkQc6HBU_pFPWpdvMUPevEKo"
+BOT_TOKEN = "TU_TOKEN_DEL_BOT"
 YOUR_CHAT_ID = 5666918269  
 
 # Configurar logs
